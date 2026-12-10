@@ -9,7 +9,7 @@ type: "page"
 
 **PhD Student at CISPA Helmholtz Institute for Information Security**
 
-Hi there. I'm a PhD student focused on Trustworthy Machine Learning in [SprintML lab](https://sprintml.com/) at [CISPA](https://cispa.de/en), under supervision of [Prof. Adam Dziedzic](https://adam-dziedzic.com/) and [Prof. Franziska Boenisch](https://franziska-boenisch.de/). I work on:
+Hi there. I'm a PhD student focused on Trustworthy Machine Learning in [SprintML lab](https://sprintml.com/) at [CISPA](https://cispa.de/en), under supervision of [Dr. Adam Dziedzic](https://adam-dziedzic.com/) and [Prof. Dr. Franziska Boenisch](https://franziska-boenisch.de/). I work on:
 
 - **Membership & Dataset Inference Attacks**
 - **Multi-modal Large Language Models**
