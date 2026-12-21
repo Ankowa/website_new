@@ -2,6 +2,20 @@
 title: "Papers"
 ---
 
+# 2026
+
+## [PII-RADAR: RApid Detection and Replacement for PII Scrubbing]()
+
+## [P4Ms: Privacy Measurements for Multistage and Multimodal Models]()
+
+**Authors:** Bartłomiej Marek\*, **Antoni Kowalczuk**\*, Om Thakkar, Adam Dziedzic, Franziska Boenisch
+
+**Venue:** AAAI, 2027, *Poster*
+
+**Code:**
+
+**Blogpost:**
+
 # 2025
 
 ## [Finding DoRI: Discovery of Retained Images in Diffusion Models](https://arxiv.org/abs/2507.16880)
