@@ -4,17 +4,21 @@ title: "Papers"
 
 # 2026
 
-## [PII-RADAR: RApid Detection and Replacement for PII Scrubbing]()
+## [PII-RADAR: RApid Detection and Replacement for PII Scrubbing](https://arxiv.org/abs/2612.34527)
 
-## [P4Ms: Privacy Measurements for Multistage and Multimodal Models]()
+**Authors:** **Antoni Kowalczuk**\*, Bartłomiej Marek\*, Om Thakkar, Adam Dziedzic, Franziska Boenisch
+
+**Venue:** ICLR, 2027, *Poster*
+
+**Project Page:** [sprintml.com/PII_RADAR](https://sprintml.com/PII_RADAR/)
+
+## [P4Ms: Privacy Measurements for Multistage and Multimodal Models](https://arxiv.org/abs/2612.17696)
 
 **Authors:** Bartłomiej Marek\*, **Antoni Kowalczuk**\*, Om Thakkar, Adam Dziedzic, Franziska Boenisch
 
 **Venue:** AAAI, 2027, *Poster*
 
-**Code:**
-
-**Blogpost:**
+**Project Page:** [sprintml.com/P4Ms](https://sprintml.com/P4Ms/)
 
 # 2025
 

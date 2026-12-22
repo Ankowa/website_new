@@ -123,20 +123,18 @@ Code
       <link>https://antonikowalczuk.com/papers/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://antonikowalczuk.com/papers/</guid>
-      <description>&lt;h1 id=&#34;2025&#34;&gt;2025&lt;/h1&gt;
+      <description>&lt;h1 id=&#34;2026&#34;&gt;2026&lt;/h1&gt;
+&lt;h2 id=&#34;pii-radar-rapid-detection-and-replacement-for-pii-scrubbinghttpsarxivorgabs261234527&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2612.34527&#34;&gt;PII-RADAR: RApid Detection and Replacement for PII Scrubbing&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; &lt;strong&gt;Antoni Kowalczuk&lt;/strong&gt;*, Bartłomiej Marek*, Om Thakkar, Adam Dziedzic, Franziska Boenisch&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Venue:&lt;/strong&gt; ICLR, 2027, &lt;em&gt;Poster&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Page:&lt;/strong&gt; &lt;a href=&#34;https://sprintml.com/PII_RADAR/&#34;&gt;sprintml.com/PII_RADAR&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;p4ms-privacy-measurements-for-multistage-and-multimodal-modelshttpsarxivorgabs261217696&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2612.17696&#34;&gt;P4Ms: Privacy Measurements for Multistage and Multimodal Models&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Bartłomiej Marek*, &lt;strong&gt;Antoni Kowalczuk&lt;/strong&gt;*, Om Thakkar, Adam Dziedzic, Franziska Boenisch&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Venue:&lt;/strong&gt; AAAI, 2027, &lt;em&gt;Poster&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Project Page:&lt;/strong&gt; &lt;a href=&#34;https://sprintml.com/P4Ms/&#34;&gt;sprintml.com/P4Ms&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id=&#34;2025&#34;&gt;2025&lt;/h1&gt;
 &lt;h2 id=&#34;finding-dori-discovery-of-retained-images-in-diffusion-modelshttpsarxivorgabs250716880&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2507.16880&#34;&gt;Finding DoRI: Discovery of Retained Images in Diffusion Models&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; &lt;strong&gt;Antoni Kowalczuk&lt;/strong&gt;*, Dominik Hintersdorf*, Lukas Struppek*, Kristian Kersting, Adam Dziedzic, Franziska Boenisch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Venue:&lt;/strong&gt; ICML, 2026, &lt;em&gt;Poster&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href=&#34;https://github.com/sprintml/finding_dori&#34;&gt;GitHub Repository&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id=&#34;privacy-attacks-on-image-autoregressive-modelshttpsarxivorgabs250202514&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2502.02514&#34;&gt;Privacy Attacks On Image AutoRegressive Models&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; &lt;strong&gt;Antoni Kowalczuk&lt;/strong&gt;*, Jan Dubiński*, Franziska Boenisch, Adam Dziedzic&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Venue:&lt;/strong&gt; ICML, 2025, &lt;em&gt;Poster&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href=&#34;https://github.com/sprintml/privacy_attacks_against_iars&#34;&gt;GitHub Repository&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Blogpost:&lt;/strong&gt; &lt;a href=&#34;https://antonikowalczuk.com/blog/priv_iar/&#34;&gt;https://antonikowalczuk.com/blog/priv_iar/&lt;/a&gt;, &lt;a href=&#34;https://sprintml.com/2025/02/04/iars-privacy.html&#34;&gt;https://sprintml.com/2025/02/04/iars-privacy.html&lt;/a&gt;&lt;/p&gt;
-&lt;h1 id=&#34;2024&#34;&gt;2024&lt;/h1&gt;
-&lt;h2 id=&#34;cdi-copyrighted-data-identification-in-diffusion-modelshttparxivorgabs241112858&#34;&gt;&lt;a href=&#34;http://arxiv.org/abs/2411.12858&#34;&gt;CDI: Copyrighted Data Identification in Diffusion Models&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jan Dubiński*, &lt;strong&gt;Antoni Kowalczuk&lt;/strong&gt;*, Franziska Boenisch, Adam Dziedzic&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href=&#34;https://github.com/sprintml/copyrighted_data_identification&#34;&gt;GitHub Repository&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; &lt;strong&gt;Antoni Kowalczuk&lt;/strong&gt;*, Dominik Hintersdorf*, Lukas Struppek*, Kristian Kersting, Adam Dziedzic, Franziska Boenisch&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

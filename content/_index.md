@@ -24,6 +24,8 @@ So far, I've published to:
 - **CVPR** (Workshop, Main Track--Poster)
 - **WACV** (Main Track--Poster)
 - **ICML** (Workshop, Main Track--Poster x2)
+- **AAAI** (Main Track--Poster)
+- **ICLR** (Main Track--Poster)
 
 [See my papers here](papers)
 
