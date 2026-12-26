@@ -38400,3 +38400,8 @@ To github.com:Ankowa/website_new.git
  1 file changed, 7 insertions(+)
 To github.com:Ankowa/website_new.git
    74df14b..bb03fb5  master -> master
+[master ca9fb9f] Auto-backup commit on Sat 26 Dec 2026 12:00:01 AM CET
+ 1 file changed, 4 insertions(+)
+To github.com:Ankowa/website_new.git
+   bb03fb5..ca9fb9f  master -> master
+error: could not lock config file /root/.gitconfig: File exists
